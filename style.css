@@ -1,0 +1,95 @@
+/* Deja el bloque del asterisco (*) aquí arriba intacto */
+
+body {
+    background-color: #eef2f3;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 40px; /* Le damos un respiro a los bordes de la pantalla */
+}
+
+/* Estilo de la caja de la tarjeta */
+.tarjeta-perfil {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Una sombra suave para que flote */
+    text-align: center; /* Centra todo el texto e imagen dentro de la tarjeta */
+}
+
+/* Estilo de la foto para que sea un círculo perfecto */
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Hace la imagen redonda */
+    border: 3px solid #3498db;
+    margin-bottom: 15px;
+}
+
+.nombre {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.puesto {
+    color: #3498db;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-transform: uppercase; /* Vuelve el texto a mayúsculas */
+}
+
+.descripcion {
+    color: #7f8c8d;
+    font-size: 15px;
+    line-height: 1.5; /* Separa las líneas de texto para que sea fácil de leer */
+    margin-bottom: 25px;
+}
+
+/* Nuestro botón mejorado */
+.boton-contacto {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px; /* Botón en forma de cápsula */
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-contacto:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px); /* El botón sube un poquito al pasar el mouse */
+}
+
+.contenedor-proyectos {
+    display: grid; /* ¡Activamos la magia del Grid! */
+    grid-template-columns: repeat(3, 1fr); /* Esto crea exactamente 3 columnas del mismo tamaño */
+    gap: 30px; /* El espacio de separación entre cada tarjeta */
+    max-width: 1200px; /* Evita que la rejilla se estire demasiado en pantallas gigantes */
+    margin: 0 auto; /* Centra todo el bloque en la pantalla */
+}
+/* Este código solo se activará si la pantalla mide 768 píxeles de ancho o menos (tamaño tablet/celular) */
+@media (max-width: 768px) {
+    
+    .contenedor-proyectos {
+        /* Cambiamos las 3 columnas por solo 1 columna */
+        grid-template-columns: 1fr; 
+        /* Reducimos un poco el espacio entre tarjetas para que quepa mejor */
+        gap: 20px; 
+    }
+
+    body {
+        /* Reducimos el espacio exterior en pantallas pequeñas */
+        padding: 20px; 
+    }
+}
+
+@media (max-width: 768px) {
+    .contenedor-proyectos {
+        grid-template-columns: 1fr; /* 1fr significa una sola columna */
+        gap: 20px;
+    }
+}
